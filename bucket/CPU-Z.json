@@ -1,10 +1,10 @@
 {
-    "version": "3.1.0",
+    "version": "3.2.1",
     "description": "CPU-Z是一款CPU检测软件",
     "homepage": "https://pc.qq.com/detail/19/detail_1019.html",
     "license": "Freeware",
     "url": "https://vcdn.qzz.io/pcmgr/download/1019#/CPU-Z.exe",
-    "hash": "2bd8e75a9c4ae99400c1c06262a5bd6127b81de7b57d4e459f0c382bdc3bc189",
+    "hash": "f01c842a628d97f273f651b1279154e988cde4b3a4671407d8ddd72798b50412",
     "innosetup": true,
     "shortcuts": [
         [
