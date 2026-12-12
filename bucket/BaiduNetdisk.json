@@ -1,10 +1,10 @@
 {
     "homepage": "https://pc.qq.com/detail/14/detail_32414.html",
     "description": "百度网盘",
-    "version": "8.10.5.101",
+    "version": "8.11.2.101",
     "license": "https://pan.baidu.com/disk/main#/protocol/duty_mobi",
-    "url": "https://vcdn.qzz.io/pcmgr/download/32414#/BaiduNetdisk-8.10.5.101.7z",
-    "hash": "47aceae48ea46be32ab965d79225739dcc358532a29245fed4dfb414a448672d",
+    "url": "https://vcdn.qzz.io/pcmgr/download/32414#/BaiduNetdisk-8.11.2.101.7z",
+    "hash": "4dc58451f00196b49acd1b804c85e6e9bf040491e4371c731ab6ef1dfdfa8af6",
     "shortcuts": [
         [
             "BaiduNetdisk.exe",
