@@ -1,10 +1,10 @@
 {
     "homepage": "https://pc.qq.com/detail/15/detail_1215.html",
     "description": "WPS Office是一款由金山软件开发的办公软件 包含文字、表格、演示等组件 支持多平台使用。",
-    "version": "12.1.0.29690",
+    "version": "12.1.0.30321",
     "license": "Freeware",
     "url": "https://vcdn.qzz.io/pcmgr/download/1215#/WPS-Office.7z",
-    "hash": "700e81331e07a1dfaeaf7caea47b810989d3e397a6e736b5452c617d70e0a168",
+    "hash": "14197113e2ca5dab34d9fa3512a29224ab04f392ce1501c7ff2c7daf5f4dfdf6",
     "extract_dir": "$_11_",
     "bin": "wpsoffice.exe",
     "shortcuts": [
